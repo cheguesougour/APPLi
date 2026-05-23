@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <!-- Titre -->
+    <TextView
+        android:id="@+id/titreApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PROJET VIDÉO ÉDUCATIVE"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:textColor="#333333" />
+
+    <!-- Lecteur vidéo -->
+    <VideoView
+        android:id="@+id/monLecteur"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginBottom="8dp"
+        android:background="#000000" />
+
+    <!-- Temps (actuel / total) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/tempsActuel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="00:00"
+            android:textSize="12sp"
+            android:textColor="#666666" />
+
+        <TextView
+            android:id="@+id/tempsTotal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="00:00"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:gravity="end" />
+
+    </LinearLayout>
+
+    <!-- Barre de progression -->
+    <SeekBar
+        android:id="@+id/seekBarVideo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Contrôles de lecture -->
+    <LinearLayout
+        android:id="@+id/layoutControles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnRetour"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="◀◀"
+            android:textSize="16sp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnLire"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="▶"
+            android:textSize="16sp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnPause"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="⏸"
+            android:textSize="16sp"
+            android:layout_marginEnd="4dp" />
+
+       
+        <Button
+            android:id="@+id/btnAvance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="▶▶"
+            android:textSize="16sp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnPleinEcran"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="⛶"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <!-- Titre de la section chapitres -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📚 CHAPITRES :"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Liste de chapitres -->
+    <ListView
+        android:id="@+id/listeChapitres"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="12dp"
+        android:background="#FFFFFF"
+        android:divider="#CCCCCC"
+        android:dividerHeight="1dp" />
+
+    <!-- Bouton Voir Favoris -->
+    <Button
+        android:id="@+id/btnVoirFavoris"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⭐ VOIR LES FAVORIS"
+        android:textSize="14sp"
+        android:backgroundTint="#FF9800" />
+
+</LinearLayout>
